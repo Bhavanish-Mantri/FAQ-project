@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b0f14, #151a21);
+  color: #d1d5db;
+}
+
+h1 {
+  text-align: center;
+  margin: 60px 0 40px;
+  font-size: 28px;
+  font-weight: 500;
+  color: #9fb8ad;
+  letter-spacing: 0.4px;
+}
+
+.faq-container {
+  max-width: 720px;
+  margin: 0 auto 80px;
+  padding: 0 20px;
+}
+
+.faq {
+  background: rgba(21, 26, 33, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  margin-bottom: 18px;
+  padding: 26px 30px;
+  position: relative;
+  transition: all 0.25s ease;
+  scroll-margin-top: 80px;
+}
+
+.faq:hover {
+  border-color: rgba(159, 184, 173, 0.35);
+}
+
+.faq.active {
+  background: rgba(16, 20, 26, 0.95);
+}
+
+.faq-title {
+  font-size: 15.5px;
+  font-weight: 500;
+  color: #e5e7eb;
+  padding-right: 52px;
+  line-height: 1.55;
+}
+
+.faq-text {
+  display: none;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #b6bcc6;
+}
+
+.faq.active .faq-text {
+  display: block;
+}
+
+.faq-toggle {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+
+  background: rgba(159, 184, 173, 0.15);
+  color: #9fb8ad;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.faq-toggle:hover {
+  background: rgba(159, 184, 173, 0.25);
+}
+
+.faq-toggle:focus {
+  outline: none;
+}
+
+.faq-toggle .fa-times {
+  display: none;
+}
+
+.faq.active .faq-toggle .fa-times {
+  display: block;
+}
+
+.faq.active .faq-toggle .fa-chevron-down {
+  display: none;
+}
